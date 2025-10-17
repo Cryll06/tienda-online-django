@@ -1,0 +1,5 @@
+.card-img-top-uniform {
+    height: 200px; /* Puedes ajustar esta altura a tu gusto */
+    width: 100%;
+    object-fit: cover; /* Esta es la propiedad mágica que evita la deformación */
+}
